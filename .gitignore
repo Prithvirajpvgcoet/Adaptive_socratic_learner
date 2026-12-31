@@ -1,0 +1,20 @@
+# Secrets & Environment
+.env
+infra/.env
+apps/api/.env
+
+# Python / Virtualenv / Caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local SQLite & Uploaded Files
+*.db
+*.sqlite3
+data/uploads/
+data/chroma/
+
+# Node / Frontend Build
+apps/web/node_modules/
+apps/web/dist/

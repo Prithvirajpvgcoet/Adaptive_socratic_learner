@@ -1,0 +1,21 @@
+# Lightweight dev compose: runs Postgres + MailHog while running uvicorn & vite locally
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: socratic
+      POSTGRES_PASSWORD: socratic
+      POSTGRES_DB: socratic
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata_dev:/var/lib/postgresql/data
+
+  mailhog:
+    image: mailhog/mailhog:latest
+    ports:
+      - "1025:1025"
+      - "8025:8025"
+
+volumes:
+  pgdata_dev:
