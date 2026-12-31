@@ -1,12 +1,5 @@
 import { useState } from "react";
-import { TokenResponse } from "../api/client";
-
-export interface AuthUser {
-  userId: number;
-  name: string;
-  email: string;
-  token: string;
-}
+import type { AuthUser, TokenResponse } from "../types";
 
 function readStoredUser(): AuthUser | null {
   const raw = localStorage.getItem("socratic_user");
